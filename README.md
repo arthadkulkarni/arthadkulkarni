@@ -24,11 +24,11 @@ I'm passionate about building intelligent systems that solve real-world problems
 
 ## 🚀 Featured Projects
 
-**[AI Trading Bot](https://github.com/arthadkulkarni)** - Automated trading strategies with ML-powered market prediction using QuantConnect
+**[AI Trading Bot]([https://github.com/arthadkulkarni](https://github.com/arthadkulkarni/AI-Trading-Bot))** - Automated trading strategies with ML-powered market prediction using QuantConnect
 
-**[NFL Game Outcome Prediction](https://github.com/arthadkulkarni)** - Linear regression model forecasting game outcomes from historical statistics
+**[NFL Game Outcome Prediction]([https://github.com/arthadkulkarni](https://github.com/arthadkulkarni/NFL-Game-By-Game-Predictions))** - Linear regression model forecasting game outcomes from historical statistics
 
-**[NBA Stats Zone](https://github.com/arthadkulkarni)** - Full-stack web app with Flask APIs, React frontend, and PostgreSQL for NBA analytics
+**[NBA Stats Zone]([https://github.com/arthadkulkarni](https://github.com/arthadkulkarni/NBA_Stats_Zone_Backend))** - Full-stack web app with Flask APIs, React frontend, and PostgreSQL for NBA analytics
 
 ## 🛠️ Tech Stack
 
