@@ -50,8 +50,6 @@ I'm passionate about building intelligent systems that solve real-world problems
 
 **Currently seeking opportunities in AI/ML Engineering and Research!**
 
-*"Building intelligent systems that make a difference, one model at a time."*## Hi there 👋
-
 <!--
 **arthadkulkarni/arthadkulkarni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
